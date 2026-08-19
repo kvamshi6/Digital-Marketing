@@ -1,0 +1,6 @@
+interface:
+  display_name: "Social Media"
+  short_description: "Draft organic social plans and posts"
+  default_prompt: "Use $social-media to draft a channel-native social calendar."
+policy:
+  allow_implicit_invocation: true

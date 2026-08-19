@@ -1,0 +1,4 @@
+interface:
+  display_name: Content Draft Generation
+  short_description: Draft a reviewable evidence-limited article from a validated brief.
+  default_prompt: Generate a structured article draft that preserves factual gaps and never publishes externally.

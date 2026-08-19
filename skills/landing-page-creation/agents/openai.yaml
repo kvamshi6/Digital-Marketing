@@ -1,0 +1,6 @@
+interface:
+  display_name: "Landing Page Creation"
+  short_description: "Conversion-focused landing-page draft"
+  default_prompt: "Use $landing-page-creation to draft a landing-page brief for this offer."
+policy:
+  allow_implicit_invocation: true

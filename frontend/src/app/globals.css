@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --foreground: #e2e8f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card { border: 1px solid rgb(30 41 59); border-radius: 1rem; background: rgb(15 23 42 / 0.7); padding: 1.5rem; }
+.field { display: block; margin-top: 0.5rem; width: 100%; border: 1px solid rgb(51 65 85); border-radius: 0.5rem; background: rgb(2 6 23); padding: 0.625rem 0.75rem; color: white; outline: none; }
+.field:focus { box-shadow: 0 0 0 2px rgb(103 232 249); }
+.label { display: block; font-size: 0.875rem; font-weight: 500; color: rgb(203 213 225); }
+.eyebrow { font-size: 0.875rem; font-weight: 600; color: rgb(103 232 249); }
+.muted-label { font-weight: 500; color: rgb(100 116 139); }
+.button-primary, .button-secondary { border-radius: 0.5rem; padding: 0.625rem 1rem; font-size: 0.875rem; font-weight: 600; transition: opacity 150ms ease; }
+.button-primary { background: rgb(6 182 212); color: rgb(8 47 73); }
+.button-secondary { border: 1px solid rgb(71 85 105); color: rgb(226 232 240); }
+.button-primary:disabled, .button-secondary:disabled, fieldset:disabled { cursor: not-allowed; opacity: 0.5; }

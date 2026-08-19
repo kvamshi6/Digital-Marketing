@@ -1,0 +1,6 @@
+interface:
+  display_name: "Web Performance Seo"
+  short_description: "Measured web performance and SEO diagnosis"
+  default_prompt: "Use $web-performance-seo to diagnose these page measurements."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Production Readiness"
+  short_description: "Release readiness and approval gate"
+  default_prompt: "Use $production-readiness to assess this release without deploying it."
+policy:
+  allow_implicit_invocation: true

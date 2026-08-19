@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product Research"
+  short_description: "Evidence-backed product and ICP research"
+  default_prompt: "Use $product-research to turn this product brief into a sourced research plan."
+policy:
+  allow_implicit_invocation: true

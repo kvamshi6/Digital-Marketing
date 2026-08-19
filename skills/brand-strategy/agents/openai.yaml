@@ -1,0 +1,6 @@
+interface:
+  display_name: "Brand Strategy"
+  short_description: "Evidence-led positioning and messaging"
+  default_prompt: "Use $brand-strategy to draft positioning from this approved research."
+policy:
+  allow_implicit_invocation: true

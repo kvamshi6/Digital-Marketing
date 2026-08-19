@@ -1,0 +1,6 @@
+interface:
+  display_name: "Creative Generation"
+  short_description: "Creative concepts and production briefs"
+  default_prompt: "Use $creative-generation to develop short-form concepts from this brief."
+policy:
+  allow_implicit_invocation: true

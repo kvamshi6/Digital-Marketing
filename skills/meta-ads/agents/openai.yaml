@@ -1,0 +1,6 @@
+interface:
+  display_name: "Meta Ads"
+  short_description: "Policy-aware Meta campaign drafts"
+  default_prompt: "Use $meta-ads to prepare a human-approved campaign proposal."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Website Design"
+  short_description: "Accessible website UX/UI specification"
+  default_prompt: "Use $website-design to specify an accessible flow for this page."
+policy:
+  allow_implicit_invocation: true

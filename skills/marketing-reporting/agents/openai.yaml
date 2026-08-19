@@ -1,0 +1,6 @@
+interface:
+  display_name: "Marketing Reporting"
+  short_description: "Decision-ready marketing reporting"
+  default_prompt: "Use $marketing-reporting to analyze this period with data limitations."
+policy:
+  allow_implicit_invocation: true

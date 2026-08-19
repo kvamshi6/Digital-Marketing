@@ -1,0 +1,6 @@
+interface:
+  display_name: "Keyword Strategy"
+  short_description: "Intent-led keyword and page planning"
+  default_prompt: "Use $keyword-strategy to map this audience and demand evidence to pages."
+policy:
+  allow_implicit_invocation: true

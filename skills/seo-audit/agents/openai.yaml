@@ -1,0 +1,6 @@
+interface:
+  display_name: "Seo Audit"
+  short_description: "Prioritized evidence-based SEO audit"
+  default_prompt: "Use $seo-audit to assess this authorized site without changing it."
+policy:
+  allow_implicit_invocation: true

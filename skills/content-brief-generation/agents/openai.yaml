@@ -1,0 +1,4 @@
+interface:
+  display_name: Content Brief Generation
+  short_description: Build an evidence-limited article brief from approved product strategy.
+  default_prompt: Create a typed, reviewable article brief using only approved product, brand, marketing, and SEO context.

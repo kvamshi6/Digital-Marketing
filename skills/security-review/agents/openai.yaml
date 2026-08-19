@@ -1,0 +1,6 @@
+interface:
+  display_name: "Security Review"
+  short_description: "Scoped product and integration risk review"
+  default_prompt: "Use $security-review to review this change for platform risks."
+policy:
+  allow_implicit_invocation: true

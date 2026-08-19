@@ -1,0 +1,6 @@
+interface:
+  display_name: "Campaign Planning"
+  short_description: "Integrated campaign plan and approvals"
+  default_prompt: "Use $campaign-planning to assemble an approval-ready campaign plan."
+policy:
+  allow_implicit_invocation: true

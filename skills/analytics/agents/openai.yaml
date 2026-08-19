@@ -1,0 +1,6 @@
+interface:
+  display_name: "Analytics"
+  short_description: "Privacy-aware measurement planning"
+  default_prompt: "Use $analytics to create an event and measurement plan."
+policy:
+  allow_implicit_invocation: true

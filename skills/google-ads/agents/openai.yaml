@@ -1,0 +1,6 @@
+interface:
+  display_name: "Google Ads"
+  short_description: "Policy-aware Google Ads drafts"
+  default_prompt: "Use $google-ads to prepare a conversion-ready campaign draft."
+policy:
+  allow_implicit_invocation: true

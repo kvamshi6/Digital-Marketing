@@ -1,0 +1,6 @@
+interface:
+  display_name: "Competitor Research"
+  short_description: "Public-evidence competitor comparison"
+  default_prompt: "Use $competitor-research to compare these alternatives with dated sources."
+policy:
+  allow_implicit_invocation: true

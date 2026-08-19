@@ -1,0 +1,6 @@
+interface:
+  display_name: "Conversion Optimization"
+  short_description: "Evidence-based conversion experiments"
+  default_prompt: "Use $conversion-optimization to draft a testable experiment backlog."
+policy:
+  allow_implicit_invocation: true

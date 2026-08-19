@@ -1,0 +1,6 @@
+interface:
+  display_name: "Blog Generation"
+  short_description: "Source-aware blog drafting"
+  default_prompt: "Use $blog-generation to draft a review-ready article from this brief."
+policy:
+  allow_implicit_invocation: true
